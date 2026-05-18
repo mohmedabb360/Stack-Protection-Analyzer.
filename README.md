@@ -1,5 +1,3 @@
-# Stack-Protection-Analyzer.
-
 # Stack Protection Analyzer
 
 ## Overview
